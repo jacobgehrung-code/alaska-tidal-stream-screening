@@ -1,0 +1,23 @@
+scenario_id,scenario_name,scenario_category,display_order,is_reference,active,changed_parameter,Number_of_Devices,Rotor_Diameter_m,Representative_Min_Depth_m,Representative_Max_Depth_m,Max_Community_Distance_km,Min_Mean_Current_Speed_m_s,Capacity_Factor,Power_Coefficient_Cp,Demand_Match_Function,Demand_Match_Full_Score_Max_Ratio,Demand_Match_Zero_Score_Max_Ratio,notes
+D-S1,Small rotor - 1 device,deployment,10,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,1,5,10,,,,,,,,,Lower-bound small-rotor deployment.
+D-S2,Small rotor - 2 devices,deployment,20,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,2,5,10,,,,,,,,,Small-rotor deployment alternative.
+D-S4,Small rotor - 4 devices,deployment,30,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,4,5,10,,,,,,,,,Small-rotor deployment alternative.
+D-S8,Small rotor - 8 devices,deployment,40,true,true,Reference configuration,8,5,10,150,20,0.4,0.3,0.4,capped,1.2,2,Primary reference configuration for main scoring results.
+D-M1,Medium rotor - 1 device,deployment,50,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,1,10,20,,,,,,,,,Medium-rotor deployment alternative.
+D-M2,Medium rotor - 2 devices,deployment,60,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,2,10,20,,,,,,,,,Medium-rotor deployment alternative.
+D-M4,Medium rotor - 4 devices,deployment,70,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,4,10,20,,,,,,,,,Medium-rotor deployment alternative.
+D-M8,Medium rotor - 8 devices,deployment,80,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,8,10,20,,,,,,,,,Medium-rotor array alternative.
+D-L1,Large rotor - 1 device,deployment,90,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,1,20,50,,,,,,,,,Large-rotor deployment alternative.
+D-L2,Large rotor - 2 devices,deployment,100,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,2,20,50,,,,,,,,,Large-rotor deployment alternative.
+D-L4,Large rotor - 4 devices,deployment,110,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,4,20,50,,,,,,,,,Large-rotor deployment alternative.
+D-L8,Large rotor - 8 devices,deployment,120,false,true,Number_of_Devices; Rotor_Diameter_m; Representative_Min_Depth_m,8,20,50,,,,,,,,,Large-rotor array alternative.
+R-DEP100,Maximum depth - 100 m,restrictive,210,false,true,Representative_Max_Depth_m,,,,100,,,,,,,,One-at-a-time restrictive depth scenario relative to D-S8.
+R-DIST10,Maximum community distance - 10 km,restrictive,220,false,true,Max_Community_Distance_km,,,,,10,,,,,,,One-at-a-time restrictive distance scenario relative to D-S8.
+R-DIST5,Maximum community distance - 5 km,restrictive,230,false,true,Max_Community_Distance_km,,,,,5,,,,,,,One-at-a-time restrictive distance scenario relative to D-S8.
+R-CUR05,Minimum mean current speed - 0.5 m/s,restrictive,240,false,true,Min_Mean_Current_Speed_m_s,,,,,,0.5,,,,,,One-at-a-time restrictive current-speed scenario relative to D-S8.
+R-CUR10,Minimum mean current speed - 1.0 m/s,restrictive,250,false,true,Min_Mean_Current_Speed_m_s,,,,,,1,,,,,,One-at-a-time restrictive current-speed scenario relative to D-S8.
+S-CF025,Capacity factor - 0.25,sensitivity,310,false,true,Capacity_Factor,,,,,,,0.25,,,,,One-at-a-time performance sensitivity relative to D-S8.
+S-CF035,Capacity factor - 0.35,sensitivity,320,false,true,Capacity_Factor,,,,,,,0.35,,,,,One-at-a-time performance sensitivity relative to D-S8.
+S-CP035,Power coefficient - 0.35,sensitivity,330,false,true,Power_Coefficient_Cp,,,,,,,,0.35,,,,One-at-a-time performance sensitivity relative to D-S8.
+S-CP045,Power coefficient - 0.45,sensitivity,340,false,true,Power_Coefficient_Cp,,,,,,,,0.45,,,,One-at-a-time performance sensitivity relative to D-S8.
+SC-TRAP,Trapezoidal demand-match scoring,scoring,410,false,true,Demand_Match_Function; Demand_Match_Full_Score_Max_Ratio; Demand_Match_Zero_Score_Max_Ratio,,,,,,,,,trapezoidal,1.2,2,"Scoring sensitivity relative to D-S8: full score from ratios 1.0 to 1.2, followed by linear decline to zero at 2.0."

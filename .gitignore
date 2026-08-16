@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+data/processed/sites_by_community_combined_layer.csv
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal

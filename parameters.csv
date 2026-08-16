@@ -1,0 +1,27 @@
+parameter_id,parameter_group,default_value,unit,description,source_or_justification
+Number_of_Devices,Engineering,8,count,Number of devices represented at each candidate site.,Study reference configuration; eight-device planned arrays are represented in the reviewed PRIMRE project evidence.
+Rotor_Diameter_m,Engineering,5,m,Rotor diameter used to calculate swept area.,Existing small-rotor study assumption retained to preserve the broadest candidate-site eligibility.
+System_Efficiency,Engineering,0.97,fraction,Balance-of-system efficiency multiplier.,Existing study assumption; retain the supporting thesis citation or methodological justification.
+Hours_Per_Year,Engineering,8760,hours/year,Hours used to convert average power to annual energy.,Calendar-year conversion assumption.
+Capacity_Factor,Engineering,0.3,fraction,Reference capacity-factor assumption.,Existing study assumption and center point for the one-at-a-time sensitivity tests.
+Power_Coefficient_Cp,Engineering,0.4,fraction,Reference turbine power coefficient.,Existing study assumption and center point for the one-at-a-time sensitivity tests.
+Water_Density_kg_m3,Engineering,1025,kg/m3,Seawater density used in the power calculation.,Existing seawater-density assumption.
+Max_Community_Distance_km,Spatial_Screening,20,km,Maximum candidate-site distance from the associated community.,Existing inclusive reference threshold.
+Representative_Min_Depth_m,Spatial_Screening,10,m,Minimum representative installation depth for the reference rotor class.,Existing small-rotor deployment assumption.
+Representative_Max_Depth_m,Spatial_Screening,150,m,Maximum representative installation depth.,Existing inclusive reference threshold.
+Min_Mean_Current_Speed_m_s,Spatial_Screening,0.4,m/s,Minimum mean current speed retained for candidate-site scoring.,Existing inclusive reference threshold.
+Max_Port_Distance_km,Spatial_Screening,60,km,Maximum community distance from a port used in community screening.,Existing study assumption; not varied in the current scenario set.
+Candidate_Point_Spacing_km,Spatial_Screening,1,km,Spacing of candidate-site points.,Existing GIS candidate-site design.
+Demand_Match_Function,Scoring,capped,text,Demand-match value function used for the reference configuration.,Reference method: linear increase to annual energy-demand equivalence and cap at a full score.
+Demand_Match_Target_Ratio,Scoring,1,ratio,Annual energy-demand ratio associated with demand equivalence.,"A ratio of one represents annual energy equivalence, not hourly supply-demand matching."
+Demand_Match_Full_Score_Max_Ratio,Scoring,1.2,ratio,Upper edge of the full-score plateau for the trapezoidal sensitivity function.,Study-defined oversupply-tolerance assumption; used only when the trapezoidal function is active.
+Demand_Match_Zero_Score_Max_Ratio,Scoring,2,ratio,Ratio at which the declining limb of the trapezoidal sensitivity reaches zero.,Study-defined substantial-oversupply threshold; used only when the trapezoidal function is active.
+Range_Full_Score_Distance_km,Scoring,1,km,Distance at or below which the range criterion receives a full score.,Existing study scoring assumption.
+Range_Zero_Score_Distance_km,Scoring,20,km,Distance at or above which the range criterion receives a zero score.,Existing study scoring assumption aligned with the reference distance screen.
+Depth_Zero_Score_Min_m,Scoring,5,m,Shallow-depth zero-score breakpoint.,Existing study scoring assumption.
+Depth_Full_Score_Min_m,Scoring,20,m,Lower edge of the full-score depth interval.,Existing study scoring assumption.
+Depth_Full_Score_Max_m,Scoring,60,m,Upper edge of the full-score depth interval.,Existing study scoring assumption.
+Depth_Zero_Score_Max_m,Scoring,150,m,Deep-depth zero-score breakpoint.,Existing study scoring assumption aligned with the reference depth screen.
+Demand_Match_Weight,Scoring,0.3333333333333333,fraction,Nominal weight assigned to demand match.,Equal nominal weighting across the three MCDA criteria.
+Range_Weight,Scoring,0.3333333333333333,fraction,Nominal weight assigned to community distance.,Equal nominal weighting across the three MCDA criteria.
+Depth_Weight,Scoring,0.3333333333333333,fraction,Nominal weight assigned to depth.,Equal nominal weighting across the three MCDA criteria.
